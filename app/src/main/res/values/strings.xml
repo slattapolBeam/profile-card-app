@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ProfileCard</string>
+    <string name="profile_name">Lattapol Salaewong</string>
+    <string name="profile_major">สาขาเทคโนโลยีสารสนเทศ</string>
+    <string name="profile_major2">วิทยาลัยเทคโนโลยีภาคตะวันออก (อี.เทค)</string>
+    <string name="btn_contact">ติดต่อฉัน</string>
+    <string name="desc_profile_image">รูปโปรไฟล์ของผู้ใช้</string>
+</resources>

@@ -1,0 +1,8 @@
+<resources>
+    <color name="bg_surface">#FFF7F7F7</color>
+    <color name="text_primary">#FF1F2937</color>
+    <color name="text_secondary">#FF6B7280</color>
+    <color name="btn_primary">#FF2563EB</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="avatar_ring">#FFE5E7EB</color>
+</resources>
